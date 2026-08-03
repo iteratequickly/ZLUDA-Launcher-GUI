@@ -14,6 +14,11 @@ A **local-first Windows GUI** for launching CUDA applications through [ZLUDA](ht
 [![Platform](https://img.shields.io/badge/platform-Windows-lightgrey)](#requirements)
 [![ZLUDA](https://img.shields.io/badge/requires-ZLUDA-orange)](https://github.com/vosen/ZLUDA)
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iteratequickly/ZLUDA-Launcher-GUI/refs/heads/main/assets/banner.png" alt="ZLUDA Launcher GUI Preview" width="800">
+</p>
+
+
 ---
 
 ## ✨ Why This Tool Exists
